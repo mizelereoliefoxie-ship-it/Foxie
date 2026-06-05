@@ -1,0 +1,6 @@
+jupyter
+plotly
+numpy
+scikit-learn
+jupyter-cache
+python-kaleido==0.2.1
